@@ -1,0 +1,15 @@
+{
+  "client_id": "https://alexdavyd.github.io/butler-oauth/butler.json",
+  "client_name": "Butler",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/food/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ]
+}
